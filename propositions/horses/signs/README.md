@@ -28,4 +28,6 @@ All spellings are silently modernized. Original spellings can be found in the [P
 
 Data derived from manuscripts which are Public Records in Crown Copyright held by The National Archives of the UK. The text is available under the [Open Government Licence](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 
-Gavin Robinson holds copyright in the documentation and may hold copyright or database right in the data structures and the datasets as a whole. These rights are waived under a CC-BY licence. Database right does not apply outside the UK.
+If Gavin Robinson holds copyright or database right in the data structures and the datasets as a whole, these rights are waived under a CC-BY licence. Database right does not apply outside the UK.
+
+This documentation does not have copyright because it does not meet the criteria for original work currently used in the UK and EU.
