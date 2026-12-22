@@ -54,4 +54,4 @@ These files have been moved to the [pd-data repository](https://github.com/drgav
 
 Where these datasets are partly or wholly under the Open Government Licence, this will be stated in their readme files.
 
-Gavin Robinson created all documentation. Rights waived under CC-BY.
+Documentation for datasets has no copyright because it does not meet the criteria for original work currently used in the UK and EU. Some notes are original literary works, and rights in them are waived under CC-BY. This will be stated in the rights statements of the relevant files.
