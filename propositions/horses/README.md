@@ -148,4 +148,4 @@ The transcript provided here does not have its own copyright because it is an un
 
 If any copyright or database right subsist in the structure of the XML tags, the structure of the CSV file, or the code in the XSL files, they are waived under a CC-BY licence.
 
-Gavin Robinson holds copyright in this documentation. This right is waived under CC-BY.
+This documentation does not have copyright because it does not meet the criteria for original work currently used in the UK and EU.
