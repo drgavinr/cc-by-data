@@ -39,4 +39,6 @@ See [delimited text documentation](https://github.com/drgavinr/cc-by-data/blob/m
 
 Includes Crown Copyright data from Public Records and TNA's catalogue, available under the [Open Government Licence](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 
-Gavin Robinson holds copyright in the documentation and new catalogue descriptions, and may hold copyright or database right in the data structures and the datasets as a whole. These rights are waived under a CC-BY licence. Database right does not apply outside the UK.
+If Gavin Robinson holds copyright or database right in the data structures and the datasets as a whole, these rights are waived under a CC-BY licence. Database right does not apply outside the UK.
+
+There is no copyright in this documentation or the new catalogue descriptions because they do not meet the criteria for original work currently used in the UK and EU.
