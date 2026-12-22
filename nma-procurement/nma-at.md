@@ -76,6 +76,12 @@ The Army Committee's reasons for its establishment included:
 
 'For Pyoneers 100, or 120 is as little as may be for making the wayes for the Gonnes & the Carriages with one part, the other to cutt the hedges that the foot and horse may march on both sides the Traine without retarding it by which meanes the march may be advanced 4 or 5 miles in a day. Former Lists having allowed some 400 & at the least 160 for upon a day of Battaile they cutt wayes & hedges, which we have found by experience to be of exceeding use'.[^12]
 
+## Rights statement
+
+This file is an original literary work created by Gavin Robinson. Rights waived under CC-BY.
+
+Direct quotations from original manuscripts are from Public Records in Crown Copyright held by TNA. The text is freely reusable under the [Open Government Licence](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+
 ## References
 
 [^1]: [British History Online: Commons Journal, volume 4, pp. 69-70](https://www.british-history.ac.uk/commons-jrnl/vol4/pp69-70).
