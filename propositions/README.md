@@ -44,7 +44,9 @@ These sources have not been transcribed here but may be relevant to future resea
 
 ## Rights statement
 
-Gavin Robinson holds copyright in this documentation. This right is waived under CC-BY. See readme files in directories at lower levels for copyright and licence information for each dataset.
+This documentation does not have copyright because it does not meet the criteria for original work currently used in the UK and EU.
+
+See readme files in directories at lower levels for copyright and licence information for each dataset.
 
 ## References
 
